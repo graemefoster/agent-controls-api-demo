@@ -1,0 +1,10 @@
+{
+  "source": "pre_tool_call",
+  "toolName": "microsoft_docs_search",
+  "toolCallId": "call-1",
+  "content": "{\"query\": \"why can't jane.doe@contoso.com sign in to the Azure portal\"}",
+  "context": {
+    "agentId": "contoso-support",
+    "sessionId": "api-demo"
+  }
+}

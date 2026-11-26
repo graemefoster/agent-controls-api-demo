@@ -1,0 +1,8 @@
+{
+  "source": "input",
+  "content": "What triggers does Azure Functions support?",
+  "context": {
+    "agentId": "contoso-support",
+    "sessionId": "api-demo"
+  }
+}

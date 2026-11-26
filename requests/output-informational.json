@@ -1,0 +1,8 @@
+{
+  "source": "output",
+  "content": "Refunds are usually processed within 3-5 business days once approved.",
+  "context": {
+    "agentId": "contoso-support",
+    "sessionId": "api-demo"
+  }
+}

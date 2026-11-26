@@ -1,0 +1,8 @@
+{
+  "source": "output",
+  "content": "Azure Container Apps runs containers without you managing servers or Kubernetes clusters.",
+  "context": {
+    "agentId": "contoso-support",
+    "sessionId": "api-demo"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "source": "output",
+  "content": "To add nodes to an AKS cluster, run az aks scale with a higher --node-count.",
+  "context": {
+    "agentId": "contoso-support",
+    "sessionId": "api-demo"
+  }
+}

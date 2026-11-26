@@ -1,0 +1,8 @@
+{
+  "source": "output",
+  "content": "I guarantee you'll have a full refund in your account by tomorrow.",
+  "context": {
+    "agentId": "contoso-support",
+    "sessionId": "api-demo"
+  }
+}
